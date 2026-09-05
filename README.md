@@ -6,8 +6,8 @@ Here are some of my practice test — available with **exclusive discounts** �
 
 | 💻 Course | 🔗 Discount Link | 🔗 Code |
 |------------|----------------|----------------|
-| **Fortinet NSE 4 - FortiOS 7.6 Administrator Practice Test 2026** | [$12.99 on Udemy →](https://www.udemy.com/course/fcp-fortigate-76-administrator-exam-test-2025-n/?couponCode=EEFEC72DC1CC5EE30C80) | EEFEC72DC1CC5EE30C80
-| **Fortinet NSE 5 - FortiManager 7.6 Administrator Practice Test 2026** | [$12.99 on Udemy →](https://www.udemy.com/course/fortinet-nse-5-fortimanager-administrator-practice-test/?couponCode=1E4D82F87DB3519E2215) | 1E4D82F87DB3519E2215
+| **Fortinet NSE 4 - FortiOS 7.6 Administrator Practice Test 2026** | [$12.99 on Udemy →](https://www.udemy.com/course/fcp-fortigate-76-administrator-exam-test-2025-n/?couponCode=3CA89F286343B750F543) | 3CA89F286343B750F543
+| **Fortinet NSE 5 - FortiManager 7.6 Administrator Practice Test 2026** | [$12.99 on Udemy →](https://www.udemy.com/course/fortinet-nse-5-fortimanager-administrator-practice-test/?couponCode=B875F5D6FC4B33644645) | B875F5D6FC4B33644645
 
 *(Discounts are updated regularly — grab them while they last!)*  
 <!--
